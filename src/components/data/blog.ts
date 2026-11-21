@@ -18,7 +18,7 @@ const blogPosts: BlogPost[] = [
       "Glassmorphism is a great fit for portfolios because it highlights content while keeping the interface airy and modern.\n\nIn this post, I share the exact layout decisions that make a portfolio look elegant: muted backgrounds, soft borders, and polished hover states.\n\nYou’ll also learn how to structure sections and cards so your case studies and blog posts feel consistent with a brand-forward design.",
     date: "2026-05-08",
     slug: "glassmorphism-portfolio-design",
-    image: "/images/profile.jpg",
+    image: "/images/profile.png",
   },
   {
     id: 2,
