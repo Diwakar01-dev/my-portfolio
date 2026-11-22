@@ -36,10 +36,10 @@ const submit = async (ev: React.FormEvent) => {
   ev.preventDefault();
 
   if (!validate()) return;
-
-  const serviceId = import.meta.env.EMAILJS_SERVICE_ID;
-  const templateId = import.meta.env.EMAILJS_TEMPLATE_ID;
-  const publicKey = import.meta.env.EMAILJS_PUBLIC_KEY;
+  // Vite environment variables
+  const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+  const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+  const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
   try {
     setSent(false);
