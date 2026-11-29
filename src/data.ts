@@ -117,10 +117,12 @@ export const categories = [
 
 export const projects = [
   {
+    image: "/images/codeintips.png",
     title: "Codeintips-EdTech & IT Solutions Platform",
     category: "Wordpress Projects",
     desc: "Comprehensive EdTech and IT services platform offering professional training programs, AI solutions, web development, digital marketing, and business automation services with responsive design and lead generation features.",
     tech: ["WordPress", "Elementor", "PHP", "JavaScript","HTML5","CSS3", "SEO"],
+    content: "Codeintips is a comprehensive EdTech and IT services platform that offers professional training programs, AI solutions, web development, digital marketing, and business automation services. The website is designed to provide a seamless user experience with responsive design and lead generation features.",
     color: "from-amber-400 to-orange-500",
     github: "#",
     demo: "https://codeintips.com/",

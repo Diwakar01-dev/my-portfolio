@@ -82,10 +82,10 @@ export default function Portfolio() {
                       className="rounded-md bg-secondary/5 px-2 py-1 text-xs font-semibold text-main dark:bg-white/10"
                     >
                       {t}
-                    </span>
+                    </span>                    
                   ))}
                 </div>
-              </div>
+              </div> 
             </motion.article>
           ))}
         </AnimatePresence>
