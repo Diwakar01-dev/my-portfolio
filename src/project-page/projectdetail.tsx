@@ -134,7 +134,7 @@ export default function ProjectDetail() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group inline-flex items-center gap-5 rounded-full border border-amber-400/40 bg-amber-400/10 px-6 py-3 text-sm font-semibold text-amber-300 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-amber-300 hover:bg-amber-400/20 hover:text-amber-200 hover:shadow-lg hover:shadow-amber-500/15"
+                      className="group inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-6 py-3 text-sm font-semibold text-amber-300 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-amber-300 hover:bg-amber-400/20 hover:text-amber-200 hover:shadow-lg hover:shadow-amber-500/15"
                     >
                       Live Preview
                        <span className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
@@ -155,23 +155,20 @@ export default function ProjectDetail() {
                 </a>
               )}
             </div>
+            {/* Contact CTA */}
+            <Link
+             to="/#contact"
+             className="group inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-6 py-3 text-sm font-semibold text-amber-300 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-amber-300 hover:bg-amber-400/20 hover:text-amber-200 hover:shadow-lg hover:shadow-amber-500/15"
+            >
+            Discuss Your Project
+            <span className="transition-transform duration-300 group-hover:translate-x-1">
+                 →
+            </span>
+            </Link>
 
           </div>
         </motion.div>
       </div>
-
-{/* Contact CTA */}
-
-<Link
-  to="/#contact"
-  className="group inline-flex mt-8 items-center gap-5 rounded-full border border-amber-400/40 bg-amber-400/10 px-6 py-3 text-sm font-semibold text-amber-300 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-amber-300 hover:bg-amber-400/20 hover:text-amber-200 hover:shadow-lg hover:shadow-amber-500/15"
->
-  Discuss Your Project
-  <span className="transition-transform duration-300 group-hover:translate-x-1">
-    →
-  </span>
-</Link>
-
     </div>
   );
 }
