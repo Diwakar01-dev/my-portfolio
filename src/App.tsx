@@ -20,6 +20,9 @@ import Contact from "./components/sections/Contact";
 import BlogSection from "./components/sections/Blog";
 import BlogPage from "./Blog-pages/Blogpage";
 import BlogDetail from "./Blog-pages/BlogDetail";
+import Projectpage from "./project-page/projectpage";
+import ProjectDetail from "./project-page/projectdetail";
+
 
 const sectionIds = navItems.map((n) => n.id);
 
@@ -69,6 +72,8 @@ export default function App() {
             />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:slug" element={<BlogDetail />} />
+            <Route path="/projects" element={<Projectpage />} />
+            <Route path="/projects/:slug" element={<ProjectDetail />} />
           </Routes>
       </motion.main>
       </BrowserRouter>

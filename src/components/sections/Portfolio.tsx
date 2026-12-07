@@ -1,4 +1,5 @@
 import { useState } from "react";
+import {Link} from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { Github } from "../BrandIcons";
@@ -85,6 +86,13 @@ export default function Portfolio() {
                     </span>                    
                   ))}
                 </div>
+                 {/* Project Details Navigation */}
+                <Link
+                  to={`/projects/${p.slug}`}
+                  className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-primary transition hover:text-primary-dark"
+                >
+                  View Project Details →
+                </Link>
               </div> 
             </motion.article>
           ))}

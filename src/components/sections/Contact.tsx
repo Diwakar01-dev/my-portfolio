@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Mail, Phone, MapPin, Send, CheckCircle2 } from "lucide-react";
 import Section from "../Section";
@@ -85,6 +85,14 @@ const submit = async (ev: React.FormEvent) => {
     `w-full rounded-xl border bg-app px-4 py-3 text-sm text-main outline-none transition-colors focus:border-primary ${
       errors[field] ? "border-red-400" : "border-app"
     }`;
+
+    useEffect(() => {
+  if (window.location.hash === "#contact") {
+    document.getElementById("contact")?.scrollIntoView({
+      behavior: "smooth",
+    });
+  }
+}, []);
 
   return (
     <Section id="contact" eyebrow="Let's talk" title="Contact">
