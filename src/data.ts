@@ -278,22 +278,22 @@ export const projects = [
 export const services = [
   {
     icon: Code2,
-    title: "Frontend Development",
+    title: "Frontend web Development",
     desc: "Pixel-perfect, accessible interfaces built with React, Next.js and Tailwind CSS.",
   },
   {
     icon: Layers,
-    title: "Full Stack Development",
+    title: "Full-Stack Web Development",
     desc: "End-to-end web applications with robust APIs, databases and authentication.",
   },
   {
     icon: Palette,
-    title: "Website Design",
+    title: "Website Design & UI/UX",
     desc: "Beautiful, modern UI/UX design crafted in Figma with strong visual hierarchy.",
   },
   {
     icon: Smartphone,
-    title: "Responsive Websites",
+    title: "Responsive web design",
     desc: "Mobile-first layouts that look and feel perfect on every device and screen.",
   },
   // {
@@ -303,7 +303,7 @@ export const services = [
   // },
   {
     icon: FileText,
-    title: "Digital Marketing",
+    title: "Digital Marketing & SMM",
     desc: "SEO, Social Media Marketing, Meta Ads, Lead Generation and Growth Strategies.",
   },
 ];

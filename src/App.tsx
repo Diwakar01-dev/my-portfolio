@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation, } from "react-router-dom";
 import { useActiveSection, useTheme } from "./hooks";
 import { navItems } from "./data";
 import LoadingScreen from "./components/LoadingScreen";
@@ -22,9 +22,36 @@ import BlogPage from "./Blog-pages/Blogpage";
 import BlogDetail from "./Blog-pages/BlogDetail";
 import Projectpage from "./project-page/projectpage";
 import ProjectDetail from "./project-page/projectdetail";
-
+import ServiceDetail from "./service-page/servicedetail";
 
 const sectionIds = navItems.map((n) => n.id);
+
+function ScrollManager() {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      if (hash) {
+        const target = document.getElementById(hash.slice(1));
+
+        if (target) {
+          target.scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+          });
+        } else {
+          window.scrollTo(0, 0);
+        }
+      } else {
+        window.scrollTo(0, 0);
+      }
+    });
+
+    return () => cancelAnimationFrame(frame);
+  }, [pathname, hash]);
+
+  return null;
+}
 
 export default function App() {
   const { theme, toggle } = useTheme();
@@ -46,6 +73,7 @@ export default function App() {
       <FloatingNav active={active} />
 
       <BrowserRouter>
+      <ScrollManager />
         <motion.main
         initial={{ opacity: 0 }}
         animate={{ opacity: loading ? 0 : 1 }}
@@ -74,6 +102,16 @@ export default function App() {
             <Route path="/blog/:slug" element={<BlogDetail />} />
             <Route path="/projects" element={<Projectpage />} />
             <Route path="/projects/:slug" element={<ProjectDetail />} />
+            <Route path="/services/:slug" element={<ServiceDetail />} />
+            <Route
+              path="/contact"
+              element={
+                <>
+                  <Contact />
+                  <Footer />
+                </>
+              }
+            />
           </Routes>
       </motion.main>
       </BrowserRouter>
