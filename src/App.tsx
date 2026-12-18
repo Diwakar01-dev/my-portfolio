@@ -22,7 +22,7 @@ import BlogPage from "./Blog-pages/Blogpage";
 import BlogDetail from "./Blog-pages/BlogDetail";
 import Projectpage from "./project-page/projectpage";
 import ProjectDetail from "./project-page/projectdetail";
-import ServiceDetail from "./service-page/servicedetail";
+import ServiceDetail from "./service-page/serviceDetail";
 
 const sectionIds = navItems.map((n) => n.id);
 
